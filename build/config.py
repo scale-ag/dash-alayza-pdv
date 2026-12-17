@@ -29,6 +29,9 @@ SPREADSHEET_ID = "1YpkS9b10vn1_tQla1dlkjXHMYOx0fFdml9wKoHFDiWs"  # planilha "Met
 # dela aqui. Vazio = Compradores na mesma planilha do Meta Ads (padrão).
 # Alayza Braga: Vendas fica em planilha separada.
 SPREADSHEET_ID_SALES = "1XoxVG2Q0290RH0tS4YVnYo8EFT7fZrM8NsohSkcdJSA"  # aba "Vendas"
+# Aba "Meta Ads": Day · Campaign Name · Ad Set Name · Ad Name · Amount Spent ·
+#   Impressions · Link Clicks · Checkouts Initiated · Landing Page Views
+#   (Landing Page Views adicionada em 17/12/2026; o build casa as colunas por nome).
 GID_META = "0"   # aba "Meta Ads"
 GID_SALES = "0"  # aba "Vendas"
 

@@ -93,7 +93,7 @@ preencha também `SPREADSHEET_ID_SALES` em `build/config.py`.
 
 **Colunas reais — Meta Ads** (o `header_index` do `build.py` casa por nome, a
 ordem não importa):
-Day · Campaign Name · Ad Set Name · Ad Name · Amount Spent · Impressions · Link Clicks · Checkouts Initiated
+Day · Campaign Name · Ad Set Name · Ad Name · Amount Spent · Impressions · Link Clicks · Checkouts Initiated · Landing Page Views
 
 **Colunas reais — Compradores** (as usadas pelo build: data, nome, e-mail,
 produto, valor/faturamento, utm_campaign, utm_medium, coluna de `AD_UTM_COLUMN`,
@@ -108,9 +108,9 @@ via `REVENUE_COLUMN`)**, `status` (filtro de pago), `utm_campaign`, `utm_medium`
 ### Pontos de atenção deste cliente
 
 Verificado em 17/12/2026:
-- **Aba Meta Ads sem "Landing Page Views"** → Page Views/CPV/CR/VisCHK ficam zerados
-  (o build não reaproveita outra coluna por posição). Checkouts Initiated está vazio
-  nos primeiros dias.
+- **"Landing Page Views"** foi adicionada à aba Meta Ads em 17/12/2026 (última coluna;
+  o build casa por nome). Antes disso Page Views/CPV/CR/VisCHK ficavam zerados.
+  Checkouts Initiated está vazio nos primeiros dias.
 - **Aba Vendas ainda vazia** (só cabeçalho). `utm_content` → Ad Name confirmado pelo
   gestor, e o produto principal ("Plano Dinheiro de Volta") é suposição: **conferir
   `MAIN_PRODUCT_PREFIX` e o casamento campanha+anúncio na 1ª venda**.
