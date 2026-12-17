@@ -79,6 +79,9 @@ ROAS_TARGET = cfg.ROAS_TARGET
 REPORT_BAND_LOW = cfg.REPORT_BAND_LOW
 REPORT_BAND_HIGH = cfg.REPORT_BAND_HIGH
 IA_WORKER_URL = cfg.IA_WORKER_URL
+# Opcional: nome exato da coluna de receita em Compradores (ex.: "valor_liquido").
+# Ausente/vazio -> detecção automática pelos aliases em process().
+REVENUE_COLUMN = getattr(cfg, "REVENUE_COLUMN", "") or ""
 # Qual coluna UTM da planilha de Compradores carrega o Ad Name do Meta.
 # Varia por cliente conforme o parametrizador de URL usado no anuncio:
 # uns mandam o nome do anuncio em utm_content, outros em utm_term (e ai o
@@ -172,7 +175,7 @@ def is_paid(status: str) -> bool:
     sn = norm(status)
     if not sn:
         return True
-    return any(k in sn for k in ("pag", "aprov", "paid", "conclu", "complet", "ativ"))
+    return any(k in sn for k in ("pag", "aprov", "approv", "paid", "conclu", "complet", "ativ"))
 
 
 def is_main_product(prod: str) -> bool:
@@ -212,7 +215,18 @@ def header_index(header, wanted, fallback):
                     break
             if found is not None:
                 break
-        idx[key] = found if found is not None else fallback.get(key)
+        idx[key] = found
+    # Fallback posicional só para colunas não encontradas por nome E cuja
+    # posição não foi tomada por outra coluna encontrada por nome (ex.: planilha
+    # sem "Landing Page Views": a posição 7 é "Checkouts Initiated" e não pode
+    # virar Page Views).
+    taken = {i for i in idx.values() if i is not None}
+    for key in idx:
+        if idx[key] is None:
+            fb = fallback.get(key)
+            if fb is not None and fb < len(header) and fb not in taken:
+                idx[key] = fb
+                taken.add(fb)
     return idx
 
 
@@ -307,6 +321,12 @@ def process(meta_rows, sales_rows):
         # UTM nomeadas, o match por nome acima as detecta normalmente.
         {"created": 3, "name": 1, "email": 2, "prod": 0, "val": 6},
     )
+    if REVENUE_COLUMN:
+        hn = [norm(h) for h in sheader]
+        if norm(REVENUE_COLUMN) not in hn:
+            sys.exit(f"ERRO: REVENUE_COLUMN={REVENUE_COLUMN!r} não existe no cabeçalho "
+                     "da planilha de Compradores.")
+        sidx["val"] = hn.index(norm(REVENUE_COLUMN))
 
     sales = []
     for row in sales_rows[1:]:

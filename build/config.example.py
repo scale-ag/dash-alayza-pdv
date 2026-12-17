@@ -58,6 +58,10 @@ AD_UTM_COLUMN = "<<PREENCHER: utm_content | utm_term | utm_medium — a coluna q
 # <<PREENCHER: True se toda linha é venda paga; False se há coluna Status confiável>>
 COUNT_ALL_AS_PAID = True
 
+# Opcional: nome EXATO da coluna de receita na planilha de Compradores
+# (ex.: "valor_liquido"). Vazio = detecção automática.
+REVENUE_COLUMN = ""
+
 # ==========================================================================
 # 3) RÓTULOS EXIBIDOS NA INTERFACE
 # ==========================================================================
