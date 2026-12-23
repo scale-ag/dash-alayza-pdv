@@ -46,8 +46,8 @@ TAX_FACTOR = 1.13806
 # Produto principal do funil (base de Vendas/CAC/ConvCHK/Ticket). Casamento
 # por PREFIXO sobre o nome NORMALIZADO (sem acento, minúsculas) da coluna
 # Produto da planilha de Compradores — escreva sem acento e em minúsculas.
-# A CONFIRMAR na 1ª venda (aba Vendas ainda vazia em 18/12/2026).
-MAIN_PRODUCT_PREFIX = "plano dinheiro de volta"
+# Confirmado na 1ª venda (22/12/2026): produto "PDV - PLANO DE DINHEIRO DE VOLTA".
+MAIN_PRODUCT_PREFIX = "pdv - plano de dinheiro de volta"
 
 # Qual coluna UTM da planilha de Compradores carrega o Ad Name do Meta:
 # "utm_content", "utm_term" ou "utm_medium". Depende do parametrizador de URL

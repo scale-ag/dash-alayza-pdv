@@ -111,9 +111,12 @@ Verificado em 17/12/2026:
 - **"Landing Page Views"** foi adicionada à aba Meta Ads em 17/12/2026 (última coluna;
   o build casa por nome). Antes disso Page Views/CPV/CR/VisCHK ficavam zerados.
   Checkouts Initiated está vazio nos primeiros dias.
-- **Aba Vendas ainda vazia** (só cabeçalho). `utm_content` → Ad Name confirmado pelo
-  gestor, e o produto principal ("Plano Dinheiro de Volta") é suposição: **conferir
-  `MAIN_PRODUCT_PREFIX` e o casamento campanha+anúncio na 1ª venda**.
+- **Produto principal** confirmado na 1ª venda (22/12/2026): `PDV - PLANO DE DINHEIRO DE VOLTA`
+  (prefixo `pdv - plano de dinheiro de volta`). Essa venda veio do link da bio do Instagram
+  (`utm_source=ig`, `utm_content=link_in_bio`, sem `utm_campaign`) → orgânica, `meta=0`.
+  `utm_content` → Ad Name confirmado pelo gestor; o casamento campanha+anúncio ainda não foi
+  visto numa venda de anúncio.
+- Status vistos: `paid` (conta) e `waiting_payment` (Pix gerado, não conta).
 - Receita = **`valor_liquido`** (há também `valor_bruto`, não usado).
 - Há coluna `status` → `COUNT_ALL_AS_PAID = False` (conta pago/aprovado/approved/paid/complete).
 - Sem coluna de permalink do criativo (Top/Piores anúncios ficam sem link).
@@ -133,7 +136,7 @@ ConvCHK (Vendas/Checkouts) · Faturamento · ROAS (Faturamento/Gasto) · Ticket 
 
 ### Produto principal / atribuição
 - **Produto principal** = `MAIN_PRODUCT_PREFIX` (definido em `build/config.py`) —
-  neste cliente: **Plano Dinheiro de Volta** (prefixo `plano dinheiro de volta`; confirmar na 1ª venda).
+  neste cliente: **PDV - PLANO DE DINHEIRO DE VOLTA** (prefixo `pdv - plano de dinheiro de volta`).
   Base de **Vendas / CAC / ConvCHK / Ticket**.
 - **Faturamento / ROAS** = soma de **todos os produtos** do funil (orderbumps/upsells).
 - Uma venda entra no funil se: é o produto principal **OU** a combinação
