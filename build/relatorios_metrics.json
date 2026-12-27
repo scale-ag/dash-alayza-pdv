@@ -1,9 +1,9 @@
 {
-  "gerado_em": "26/12/2026 06:08",
-  "hoje": "2026-12-26",
+  "gerado_em": "27/12/2026 06:30",
+  "hoje": "2026-12-27",
   "periodo_dados": {
     "de": "2026-12-15",
-    "ate": "2026-12-24"
+    "ate": "2026-12-26"
   },
   "metas": {
     "cac": 23.0,
@@ -12,8 +12,8 @@
   "ticket_medio_geral": 40.28,
   "periodos": {
     "hoje": {
-      "de": "2026-12-26",
-      "ate": "2026-12-26",
+      "de": "2026-12-27",
+      "ate": "2026-12-27",
       "total": {
         "gasto": 0.0,
         "impr": 0.0,
@@ -61,67 +61,18 @@
       "piores_anuncios": []
     },
     "ontem": {
-      "de": "2026-12-25",
-      "ate": "2026-12-25",
-      "total": {
-        "gasto": 0.0,
-        "impr": 0.0,
-        "cliques": 0.0,
-        "pv": 0.0,
-        "ck": 0.0,
-        "vendas": 0,
-        "fat": 0.0,
-        "cpm": null,
-        "ctr": null,
-        "cpc": null,
-        "cpv": null,
-        "cr": null,
-        "cpic": null,
-        "vischk": null,
-        "convchk": null,
-        "convlp": null,
-        "cac": null,
-        "roas": null,
-        "ticket": null
-      },
-      "ads": {
-        "gasto": 0.0,
-        "impr": 0.0,
-        "cliques": 0.0,
-        "pv": 0.0,
-        "ck": 0.0,
-        "vendas": 0,
-        "fat": 0.0,
-        "cpm": null,
-        "ctr": null,
-        "cpc": null,
-        "cpv": null,
-        "cr": null,
-        "cpic": null,
-        "vischk": null,
-        "convchk": null,
-        "convlp": null,
-        "cac": null,
-        "roas": null,
-        "ticket": null
-      },
-      "campanhas": [],
-      "top_anuncios": [],
-      "piores_anuncios": []
-    },
-    "3d": {
-      "de": "2026-12-24",
+      "de": "2026-12-26",
       "ate": "2026-12-26",
       "total": {
-        "gasto": 0.01,
-        "impr": 4.0,
+        "gasto": 0.0,
+        "impr": 0.0,
         "cliques": 0.0,
         "pv": 0.0,
         "ck": 0.0,
         "vendas": 0,
         "fat": 0.0,
-        "cpm": 2.85,
-        "ctr": 0.0,
+        "cpm": null,
+        "ctr": null,
         "cpc": null,
         "cpv": null,
         "cr": null,
@@ -130,19 +81,19 @@
         "convchk": null,
         "convlp": null,
         "cac": null,
-        "roas": 0.0,
+        "roas": null,
         "ticket": null
       },
       "ads": {
-        "gasto": 0.01,
-        "impr": 4.0,
+        "gasto": 0.0,
+        "impr": 0.0,
         "cliques": 0.0,
         "pv": 0.0,
         "ck": 0.0,
         "vendas": 0,
         "fat": 0.0,
-        "cpm": 2.85,
-        "ctr": 0.0,
+        "cpm": null,
+        "ctr": null,
         "cpc": null,
         "cpv": null,
         "cr": null,
@@ -151,21 +102,21 @@
         "convchk": null,
         "convlp": null,
         "cac": null,
-        "roas": 0.0,
+        "roas": null,
         "ticket": null
       },
       "campanhas": [
         {
           "nome": "PDV | P2-FRIO | VENDAS | CBO | 2026-12-21 | Teste de criativos",
-          "gasto": 0.01,
-          "impr": 4.0,
+          "gasto": 0.0,
+          "impr": 0.0,
           "cliques": 0.0,
           "pv": 0.0,
           "ck": 0.0,
           "vendas": 0,
           "fat": 0.0,
-          "cpm": 2.85,
-          "ctr": 0.0,
+          "cpm": null,
+          "ctr": null,
           "cpc": null,
           "cpv": null,
           "cr": null,
@@ -174,24 +125,88 @@
           "convchk": null,
           "convlp": null,
           "cac": null,
-          "roas": 0.0,
+          "roas": null,
           "ticket": null
         }
       ],
-      "top_anuncios": [
+      "top_anuncios": [],
+      "piores_anuncios": []
+    },
+    "3d": {
+      "de": "2026-12-25",
+      "ate": "2026-12-27",
+      "total": {
+        "gasto": 0.0,
+        "impr": 0.0,
+        "cliques": 0.0,
+        "pv": 0.0,
+        "ck": 0.0,
+        "vendas": 0,
+        "fat": 0.0,
+        "cpm": null,
+        "ctr": null,
+        "cpc": null,
+        "cpv": null,
+        "cr": null,
+        "cpic": null,
+        "vischk": null,
+        "convchk": null,
+        "convlp": null,
+        "cac": null,
+        "roas": null,
+        "ticket": null
+      },
+      "ads": {
+        "gasto": 0.0,
+        "impr": 0.0,
+        "cliques": 0.0,
+        "pv": 0.0,
+        "ck": 0.0,
+        "vendas": 0,
+        "fat": 0.0,
+        "cpm": null,
+        "ctr": null,
+        "cpc": null,
+        "cpv": null,
+        "cr": null,
+        "cpic": null,
+        "vischk": null,
+        "convchk": null,
+        "convlp": null,
+        "cac": null,
+        "roas": null,
+        "ticket": null
+      },
+      "campanhas": [
         {
-          "nome": "AD04_Video",
-          "gasto": 0.01,
+          "nome": "PDV | P2-FRIO | VENDAS | CBO | 2026-12-21 | Teste de criativos",
+          "gasto": 0.0,
+          "impr": 0.0,
+          "cliques": 0.0,
+          "pv": 0.0,
+          "ck": 0.0,
           "vendas": 0,
+          "fat": 0.0,
+          "cpm": null,
+          "ctr": null,
+          "cpc": null,
+          "cpv": null,
+          "cr": null,
+          "cpic": null,
+          "vischk": null,
+          "convchk": null,
+          "convlp": null,
           "cac": null,
-          "roas": 0.0
+          "roas": null,
+          "ticket": null
         }
       ],
+      "top_anuncios": [],
       "piores_anuncios": []
     },
     "7d": {
-      "de": "2026-12-20",
-      "ate": "2026-12-26",
+      "de": "2026-12-21",
+      "ate": "2026-12-27",
       "total": {
         "gasto": 42.11,
         "impr": 1527.0,
@@ -320,8 +335,8 @@
       "piores_anuncios": []
     },
     "14d": {
-      "de": "2026-12-13",
-      "ate": "2026-12-26",
+      "de": "2026-12-14",
+      "ate": "2026-12-27",
       "total": {
         "gasto": 199.96,
         "impr": 5464.0,
@@ -486,8 +501,8 @@
       ]
     },
     "30d": {
-      "de": "2026-11-27",
-      "ate": "2026-12-26",
+      "de": "2026-11-28",
+      "ate": "2026-12-27",
       "total": {
         "gasto": 199.96,
         "impr": 5464.0,
@@ -653,7 +668,7 @@
     },
     "mes": {
       "de": "2026-12-01",
-      "ate": "2026-12-26",
+      "ate": "2026-12-27",
       "total": {
         "gasto": 199.96,
         "impr": 5464.0,
@@ -868,7 +883,7 @@
     },
     "todo": {
       "de": "2026-12-15",
-      "ate": "2026-12-24",
+      "ate": "2026-12-26",
       "total": {
         "gasto": 199.96,
         "impr": 5464.0,
