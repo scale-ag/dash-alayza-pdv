@@ -1,9 +1,9 @@
 {
-  "gerado_em": "27/12/2026 06:30",
-  "hoje": "2026-12-27",
+  "gerado_em": "28/12/2026 07:26",
+  "hoje": "2026-12-28",
   "periodo_dados": {
     "de": "2026-12-15",
-    "ate": "2026-12-26"
+    "ate": "2026-12-27"
   },
   "metas": {
     "cac": 23.0,
@@ -12,8 +12,8 @@
   "ticket_medio_geral": 40.28,
   "periodos": {
     "hoje": {
-      "de": "2026-12-27",
-      "ate": "2026-12-27",
+      "de": "2026-12-28",
+      "ate": "2026-12-28",
       "total": {
         "gasto": 0.0,
         "impr": 0.0,
@@ -61,8 +61,8 @@
       "piores_anuncios": []
     },
     "ontem": {
-      "de": "2026-12-26",
-      "ate": "2026-12-26",
+      "de": "2026-12-27",
+      "ate": "2026-12-27",
       "total": {
         "gasto": 0.0,
         "impr": 0.0,
@@ -133,8 +133,8 @@
       "piores_anuncios": []
     },
     "3d": {
-      "de": "2026-12-25",
-      "ate": "2026-12-27",
+      "de": "2026-12-26",
+      "ate": "2026-12-28",
       "total": {
         "gasto": 0.0,
         "impr": 0.0,
@@ -205,14 +205,14 @@
       "piores_anuncios": []
     },
     "7d": {
-      "de": "2026-12-21",
-      "ate": "2026-12-27",
+      "de": "2026-12-22",
+      "ate": "2026-12-28",
       "total": {
         "gasto": 42.11,
         "impr": 1527.0,
         "cliques": 12.0,
         "pv": 7.0,
-        "ck": 2.0,
+        "ck": 0.0,
         "vendas": 1,
         "fat": 40.28,
         "cpm": 27.58,
@@ -220,9 +220,9 @@
         "cpc": 3.51,
         "cpv": 6.02,
         "cr": 0.5833,
-        "cpic": 21.05,
-        "vischk": 0.2857,
-        "convchk": 0.0,
+        "cpic": null,
+        "vischk": 0.0,
+        "convchk": null,
         "convlp": 0.0,
         "cac": 42.11,
         "roas": 0.96,
@@ -233,7 +233,7 @@
         "impr": 1527.0,
         "cliques": 12.0,
         "pv": 7.0,
-        "ck": 2.0,
+        "ck": 0.0,
         "vendas": 0,
         "fat": 0.0,
         "cpm": 27.58,
@@ -241,9 +241,9 @@
         "cpc": 3.51,
         "cpv": 6.02,
         "cr": 0.5833,
-        "cpic": 21.05,
-        "vischk": 0.2857,
-        "convchk": 0.0,
+        "cpic": null,
+        "vischk": 0.0,
+        "convchk": null,
         "convlp": 0.0,
         "cac": null,
         "roas": 0.0,
@@ -270,28 +270,6 @@
           "convlp": 0.0,
           "cac": null,
           "roas": 0.0,
-          "ticket": null
-        },
-        {
-          "nome": "PDV | P2-FRIO | VENDAS | CBO | 2026-12-14 | Teste de criativos",
-          "gasto": 0.0,
-          "impr": 0.0,
-          "cliques": 0.0,
-          "pv": 0.0,
-          "ck": 2.0,
-          "vendas": 0,
-          "fat": 0.0,
-          "cpm": null,
-          "ctr": null,
-          "cpc": null,
-          "cpv": null,
-          "cr": null,
-          "cpic": 0.0,
-          "vischk": null,
-          "convchk": 0.0,
-          "convlp": null,
-          "cac": null,
-          "roas": null,
           "ticket": null
         }
       ],
@@ -335,8 +313,8 @@
       "piores_anuncios": []
     },
     "14d": {
-      "de": "2026-12-14",
-      "ate": "2026-12-27",
+      "de": "2026-12-15",
+      "ate": "2026-12-28",
       "total": {
         "gasto": 199.96,
         "impr": 5464.0,
@@ -501,8 +479,8 @@
       ]
     },
     "30d": {
-      "de": "2026-11-28",
-      "ate": "2026-12-27",
+      "de": "2026-11-29",
+      "ate": "2026-12-28",
       "total": {
         "gasto": 199.96,
         "impr": 5464.0,
@@ -668,7 +646,7 @@
     },
     "mes": {
       "de": "2026-12-01",
-      "ate": "2026-12-27",
+      "ate": "2026-12-28",
       "total": {
         "gasto": 199.96,
         "impr": 5464.0,
@@ -883,7 +861,7 @@
     },
     "todo": {
       "de": "2026-12-15",
-      "ate": "2026-12-26",
+      "ate": "2026-12-27",
       "total": {
         "gasto": 199.96,
         "impr": 5464.0,
